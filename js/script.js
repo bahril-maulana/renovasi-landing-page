@@ -1,5 +1,5 @@
 /* ============================================================
-   RENOVASI PRIMA — script.js
+   BRAND — script.js
    Pure JavaScript, no external libraries
    ============================================================ */
 
